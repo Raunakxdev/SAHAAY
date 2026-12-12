@@ -1,0 +1,62 @@
+{
+  "version": 8,
+  "name": "SAHAAY Himalayan Offline",
+  "sources": {
+    "himalaya_corridor": {
+      "type": "geojson",
+      "data": "asset://map/himalayan_corridor.geojson"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#F7F4E9"
+      }
+    },
+    {
+      "id": "mountain_regions",
+      "type": "fill",
+      "source": "himalaya_corridor",
+      "filter": ["==", ["get", "kind"], "region"],
+      "paint": {
+        "fill-color": "#EBE8DD",
+        "fill-outline-color": "#C3C9B0"
+      }
+    },
+    {
+      "id": "himalayan_highways",
+      "type": "line",
+      "source": "himalaya_corridor",
+      "filter": ["==", ["get", "kind"], "highway"],
+      "paint": {
+        "line-color": "#737A64",
+        "line-width": 2.5,
+        "line-dasharray": [2, 1]
+      }
+    },
+    {
+      "id": "mountain_rivers",
+      "type": "line",
+      "source": "himalaya_corridor",
+      "filter": ["==", ["get", "kind"], "river"],
+      "paint": {
+        "line-color": "#8EB4B8",
+        "line-width": 2.0
+      }
+    },
+    {
+      "id": "sector_hubs",
+      "type": "circle",
+      "source": "himalaya_corridor",
+      "filter": ["==", ["get", "kind"], "sector"],
+      "paint": {
+        "circle-radius": 5,
+        "circle-color": "#17191A",
+        "circle-stroke-width": 2,
+        "circle-stroke-color": "#B7F34A"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SAHAAY</string>
+    <string name="tagline">CONNECTING PEOPLE. PROTECTING LIVES.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_history">History</string>
+    <string name="nav_user">Profile</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="demo_mode_banner">Demo Mode • Test Alerts Saved Locally</string>
+    <string name="offline_ready_badge">Works Offline</string>
+    <string name="profile_local_disclaimer">Saved safely on this phone. Works even without internet.</string>
+    <string name="sms_airplane_warning">Airplane Mode is on. Turn it off to send SMS messages.</string>
+    <string name="sms_no_sim_warning">No mobile network or SIM found. SMS requires cellular signal.</string>
+</resources>

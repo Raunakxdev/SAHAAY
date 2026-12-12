@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soft_ivory">#FFF7F4E9</color>
+    <color name="pure_ivory">#FFFFFEF8</color>
+    <color name="midnight_black">#FF17191A</color>
+    <color name="neon_lime">#FFB7F34A</color>
+    <color name="warm_grey">#FFE6E2D8</color>
+    <color name="emergency_red">#FFE54848</color>
+    <color name="warning_amber">#FFE9A23B</color>
+</resources>

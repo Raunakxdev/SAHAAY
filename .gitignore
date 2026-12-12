@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/firebase-service-account.json
+*.jks
+*.keystore
+
+# Node
+node_modules/
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+
+# IDE / OS
+.idea/
+.DS_Store
+*.iml
+
+# Generated files
+*.log
+app/google-services.json
+.aistudio/

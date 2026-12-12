@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "region", "name": "Uttarakhand Sector", "elevation": "3,120m" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.5, 29.0], [81.0, 29.0], [81.0, 31.5], [77.5, 31.5], [77.5, 29.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "region", "name": "Himachal Corridor", "elevation": "3,450m" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[75.5, 30.8], [79.0, 30.8], [79.0, 33.2], [75.5, 33.2], [75.5, 30.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "region", "name": "Ladakh & J&K High Pass", "elevation": "4,200m" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[74.0, 32.8], [79.2, 32.8], [79.2, 35.5], [74.0, 35.5], [74.0, 32.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "region", "name": "Sikkim & Teesta Ridge", "elevation": "2,900m" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[88.0, 27.1], [89.0, 27.1], [89.0, 28.1], [88.0, 28.1], [88.0, 27.1]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "region", "name": "Arunachal Tawang Ridge", "elevation": "3,050m" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[91.5, 27.0], [96.5, 27.0], [96.5, 29.2], [91.5, 29.2], [91.5, 27.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "highway", "name": "NH-7 Rishikesh-Badrinath" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[78.26, 30.08], [78.60, 30.15], [78.98, 30.28], [79.32, 30.40], [79.56, 30.55], [79.49, 30.74]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "highway", "name": "NH-5 Hindustan-Tibet Road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[77.17, 31.10], [77.63, 31.45], [78.27, 31.54], [78.44, 31.76]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "highway", "name": "Leh-Manali / Khardung La Axis" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[77.18, 32.24], [77.57, 34.15], [77.60, 34.28]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "river", "name": "Alaknanda-Bhagirathi Basin" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[79.48, 30.75], [79.31, 30.41], [78.60, 30.14], [78.29, 30.10]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "name": "Chamoli (Uttarakhand)" },
+      "geometry": { "type": "Point", "coordinates": [79.3210, 30.4021] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "name": "Joshimath (Uttarakhand)" },
+      "geometry": { "type": "Point", "coordinates": [79.5660, 30.5506] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "name": "Reckong Peo (Himachal)" },
+      "geometry": { "type": "Point", "coordinates": [78.2742, 31.5407] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "name": "Leh (Ladakh)" },
+      "geometry": { "type": "Point", "coordinates": [77.5771, 34.1526] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "name": "Mangan (Sikkim)" },
+      "geometry": { "type": "Point", "coordinates": [88.5327, 27.5094] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "name": "Tawang (Arunachal)" },
+      "geometry": { "type": "Point", "coordinates": [91.8647, 27.5861] }
+    }
+  ]
+}
